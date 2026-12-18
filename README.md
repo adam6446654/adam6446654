@@ -1,16 +1,15 @@
-## Hi there 👋
+# Adam
 
-<!--
-**adam6446654/adam6446654** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Artificial Intelligence student at FAST NUCES Islamabad (graduating 2028), based in Islamabad, Pakistan.
 
-Here are some ideas to get you started:
+I build Python backends and small AI systems. I did a remote Python backend internship at frontair.ai, working with FastAPI and LLM API integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I've built
+- **RideFlow** — full-stack ride management system with MySQL and MongoDB, role-based login for Rider, Driver and Admin, automated SQL operations and live reporting dashboards.
+- **Ludo-playing robot (YOLO/OpenCV)** — computer-vision detection on real board input. The useful lesson was debugging: detections kept failing, I first blamed the model, then frame-by-frame inspection showed the errors clustered in specific lighting and angle conditions.
+
+## I work with
+Python · FastAPI · LLM APIs · YOLO/OpenCV · Node.js/Express · JavaScript · MySQL · MongoDB · SQL · C++
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/adam-49752b35a/
